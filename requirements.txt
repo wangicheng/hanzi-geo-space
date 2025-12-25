@@ -1,0 +1,5 @@
+fonttools
+matplotlib
+numpy
+Pillow
+scipy
